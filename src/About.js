@@ -1,5 +1,12 @@
 import React from 'react';
 function About() {
+    function Education(){
+        const edu=`<div>
+        <h6>Certification</h6><p>PLP Africa Software development<br>SYstem Administration and IT Infrastructure<br>Technical Support Fundamental<br>PRINCE2 Project Management</p>
+        <h6>Education</h6> <p>Bachelors of science in Information Technology → Mount Kenya University(2021)<br>Diploma in Information Technology → Mount Kenya University(2018)</p></div>`;
+        document.getElementById("detail").innerHTML="<h6>Education & Certs</h6>";
+        document.getElementById("description").innerHTML=edu;
+    }
 function bio(){
     const bio=`<p>I’m a versatile IT professional with hands-on experience across IT operations, software development, system administration, network support, technical troubleshooting, and graphic design.
 
@@ -53,6 +60,7 @@ backend development, and system integrations</p>
                  <button style={{color:"white",backgroundColor:"black",border:"none",fontWeight:"bold",padding:"15px",borderRadius:"20px"}} onClick={bio} >Check BIO →</button><br /><br />
                    <button style={{color:"white",backgroundColor:"black",border:"none",fontWeight:"bold",borderRadius:"20px",padding:"15px"}} onClick={serve} >What I Offer →</button><br /><br />
                    <button style={{color:"white",borderRadius:"20px",backgroundColor:"black",padding:"10px",fontWeight:"bold"}} onClick={tech} >My Tech Stack →</button><br />
+                   <button style={{color:"white",borderRadius:"20px",backgroundColor:"black",padding:"10px",fontWeight:"bold"}} onClick={Education} >Education and Certification →</button>
                    
                    
                    </>
